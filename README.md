@@ -56,8 +56,12 @@ A website developed for my local Presbyterian church, bringing together church i
 
 I'm a Reformed Christian and a member of Igreja Presbiteriana Castelo Forte.
 
-My faith is an important part of my life and shapes the principles by which I seek to live and work.
+> "Whatever you do, do all to the glory of God."
+>
+> — 1 Corinthians 10:31
+
+**Soli Deo Gloria.**
 
 ---
 
-*Always learning, building, and improving.*
+*Learn diligently, labor faithfully, and glorify God in all things.*
