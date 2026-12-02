@@ -1,4 +1,4 @@
-🌐 [English](Mr-victor01) | [Português](README.pt-br.md )
+🌐 [English](README.md) | [Português](README.pt-br.md )
 
 # Who I Am
 
