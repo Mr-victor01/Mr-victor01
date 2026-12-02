@@ -1,3 +1,5 @@
+🌐 [English](README.md) | [Português](README.pt-br.md)
+
 # Who I Am
 
 ### Systems Analysis and Development Student | Java & Liferay
