@@ -28,18 +28,17 @@ Estou continuamente aprimorando minhas habilidades técnicas por meio de projeto
 
 ### Bibline — Colaborador Voluntário
 
-Contribuo com um projeto colaborativo voltado à educação cristã, trabalhando com automação de vídeos, processamento multimídia e fluxos de produção.
+Atuei como voluntário em um projeto colaborativo de educação cristã, contribuindo para a automação da produção de vídeos, o processamento multimídia e o desenvolvimento de ferramentas para o fluxo de produção.
 
-**Principal Contribuição Técnica: Transições Personalizadas com FFmpeg**
+**Principal contribuição técnica: Desenvolvimento de uma transição personalizada com FFmpeg**
 
-Desenvolvi uma transição de vídeo personalizada utilizando **FFmpeg**, scripts em Bash e expressões matemáticas por meio do filtro `xfade`.
+Desenvolvi um efeito de transição de vídeo personalizado utilizando **FFmpeg**, scripts em Bash e expressões matemáticas aplicadas ao filtro `xfade`.
 
-- Realizei engenharia reversa de uma transição visual originalmente observada no Canva.
-- Implementei um efeito personalizado de revelação por faixas de cores utilizando o filtro `xfade` do FFmpeg e seus recursos de expressões personalizadas.
-- Apliquei valores de cores no espaço YUV, com faixa limitada e padrão BT.709, para reproduzir uma paleta de cores personalizada.
-- Implementei múltiplas camadas de cores sobrepostas, com temporizações escalonadas.
-- Utilizei funções de easing do tipo *Back* para criar movimentos suaves e dinâmicos ao longo do quadro.
-
+- Analisei uma transição visual do Canva e reproduzi seu comportamento por meio de uma implementação personalizada.
+- Desenvolvi um efeito de revelação por faixas coloridas utilizando expressões personalizadas no filtro `xfade`.
+- Ajustei o processamento das cores no espaço YUV, utilizando faixa limitada e parâmetros do padrão BT.709.
+- Combinei diferentes camadas de cores com tempos de entrada escalonados para compor o efeito visual.
+- Implementei funções de interpolação (*easing*) do tipo **Back**, criando movimentos com aceleração e efeito de ultrapassagem durante a transição.
 **Tecnologias:** FFmpeg · Bash · Processamento de Vídeo · Espaço de Cores YUV · Expressões Matemáticas
 
 ## Projetos em Destaque
@@ -67,4 +66,4 @@ Sou cristão reformado e membro da Igreja Presbiteriana Castelo Forte.
 
 ---
 
-*Estudar com dedicação, trabalhar com fidelidade e glorificar a Deus em todas as coisas.*
+*Aprenda com diligência, labute com fidelidade e glorifique a Deus em todas as coisas.*
